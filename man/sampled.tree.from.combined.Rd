@@ -5,7 +5,7 @@
 \title{Removes all unsampled lineages from a combined tree.
 Extinct tips are only sampled if they are fossils. With default settings all extant tips are sampled.}
 \usage{
-sampled.tree.from.combined(tree, rho = 1, sampled_tips = NULL)
+sampled.tree.from.combined(tree, rho = 1, sampled_tips = NULL, tol = NULL)
 }
 \arguments{
 \item{tree}{Combined tree with fossils.}
@@ -13,6 +13,8 @@ sampled.tree.from.combined(tree, rho = 1, sampled_tips = NULL)
 \item{rho}{Sampling probability of extant tips. Default 1, will be disregarded if sampled_tips is not null.}
 
 \item{sampled_tips}{List of tip labels corresponding to sampled extant tips.}
+
+\item{tol}{Rounding error tolerance for extant tip ages.}
 }
 \value{
 Sampled tree with fossils.

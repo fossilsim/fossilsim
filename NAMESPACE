@@ -60,26 +60,32 @@ export(subsample.fossils.youngest)
 export(taxonomy)
 export(tree.max)
 importClassesFrom(tidytree,treedata)
-importFrom(grDevices,adjustcolor)
-importFrom(grDevices,colors)
-importFrom(grDevices,rgb)
-importFrom(graphics,axis)
-importFrom(graphics,legend)
-importFrom(graphics,lines)
-importFrom(graphics,mtext)
-importFrom(graphics,par)
-importFrom(graphics,plot)
-importFrom(graphics,points)
-importFrom(graphics,rect)
-importFrom(graphics,segments)
-importFrom(graphics,text)
+importFrom(grDevices,
+  adjustcolor,
+  colors,
+  rgb
+)
+importFrom(graphics,
+  axis,
+  legend,
+  lines,
+  mtext,
+  par,
+  plot,
+  points,
+  rect,
+  segments,
+  text
+)
 importFrom(methods,new)
 importFrom(rlang,.data)
-importFrom(stats,na.omit)
-importFrom(stats,pnorm)
-importFrom(stats,qnorm)
-importFrom(stats,rexp)
-importFrom(stats,rlnorm)
-importFrom(stats,rpois)
-importFrom(stats,runif)
+importFrom(stats,
+  na.omit,
+  pnorm,
+  qnorm,
+  rexp,
+  rlnorm,
+  rpois,
+  runif
+)
 importFrom(utils,modifyList)

@@ -1,7 +1,7 @@
 Package: FossilSim
 Type: Package
 Title: Simulation and Plots for Fossil and Taxonomy Data
-Version: 2.4.4
+Version: 2.4.5
 Authors@R: c(person("Rachel", "Warnock", email="rachel.warnock@fau.de", role=c("aut","cph")), 
   person("Joëlle", "Barido-Sottani", email="joelle.barido-sottani@m4x.org", role=c("aut","cre","cph")), 
   person("Walker", "Pett", role=c("aut","cph")), person("Joseph", "O'Reilly", role=c("aut","cph")),
@@ -9,7 +9,6 @@ Authors@R: c(person("Rachel", "Warnock", email="rachel.warnock@fau.de", role=c("
 Description: Simulating and plotting taxonomy and fossil data on phylogenetic trees under mechanistic
     models of speciation, preservation and sampling.
 License: GPL-3
-RoxygenNote: 7.3.3
 Imports:
     ape,
     methods,
@@ -23,6 +22,7 @@ Suggests:
     TreeSim,
     treeio,
     ggtree,
+    treelayout,
     ggfun,
     ggplot2,
     ggrepel
@@ -31,3 +31,4 @@ Language: en-GB
 Encoding: UTF-8
 Depends: 
     R (>= 2.10)
+Config/roxygen2/version: 8.1.1
