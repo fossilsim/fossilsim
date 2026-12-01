@@ -1,3 +1,15 @@
+## Version 2.4.5
+
+#### Bug fixes
+* fixed issues linked to the handling of fully extinct trees
+* fixed the handling of the root edge in the `remove.stem.fossils` function
+
+### New functionality
+* all functions now use a user-defined tolerance for identifying extant tips (default = 1e-8)
+
+### Internal changes
+* technical changes for compatibility with the new `ggtree` version.
+
 ## Version 2.4.4
 * some dependencies were made optional to make installation easier
 
