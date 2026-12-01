@@ -68,7 +68,7 @@ Authors:
 \itemize{
   \item Joëlle Barido-Sottani \email{joelle.barido-sottani@m4x.org} [copyright holder]
   \item Rachel Warnock \email{rachel.warnock@fau.de} [copyright holder]
-  \item Walker Pett [copyright holder]
+  \item June Walker [copyright holder]
   \item Joseph O'Reilly [copyright holder]
   \item Ugnė Stolz [copyright holder]
 }
