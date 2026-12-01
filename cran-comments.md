@@ -1,5 +1,5 @@
 ## Test environments
-* local Ubuntu 24.04 install, R 4.5.2
+* local Ubuntu 24.04 install, R 4.6.2
 * win-builder, devel and release
 
 ## R CMD check results
